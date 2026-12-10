@@ -7,11 +7,73 @@
   <meta name="description" content="Portfólio de Bruno Santos — Forward Deployed Engineer, Desenvolvedor de IA e RPA (Python, Agentes de IA, Automation Anywhere, BotCity e Full Stack)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Fundo em camadas: grid + granulado animado + logos monocromáticos -->
   <div class="grid-bg" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-logos" aria-hidden="true">
+    <!-- Python -->
+    <svg class="bg-logo logo-python" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+      <path d="M12 2c-2.8 0-4.5 1.1-4.5 3v2.5h4.5v1H6c-2.2 0-4 1.5-4 4.5s1.6 4.5 3.8 4.5H7.5v-2.2c0-1.9 1.6-3.3 3.5-3.3h4.5c1.5 0 2.5-1.1 2.5-2.6V5c0-1.9-2-3-6-3z"/>
+      <path d="M12 22c2.8 0 4.5-1.1 4.5-3v-2.5H12v-1h6c2.2 0 4-1.5 4-4.5s-1.6-4.5-3.8-4.5h-1.7v2.2c0 1.9-1.6 3.3-3.5 3.3H8.5C7 12 6 13.1 6 14.6V19c0 1.9 2 3 6 3z"/>
+      <circle cx="9.8" cy="5.2" r="0.8" fill="currentColor"/>
+      <circle cx="14.2" cy="18.8" r="0.8" fill="currentColor"/>
+    </svg>
+
+    <!-- OpenCV (3 rings) -->
+    <svg class="bg-logo logo-opencv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+      <circle cx="12" cy="6.5" r="3.6" stroke-dasharray="17 6"/>
+      <circle cx="6.8" cy="16.2" r="3.6" stroke-dasharray="17 6"/>
+      <circle cx="17.2" cy="16.2" r="3.6" stroke-dasharray="17 6"/>
+    </svg>
+
+    <!-- RPA / Bot -->
+    <svg class="bg-logo logo-rpa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+      <rect x="4" y="7" width="16" height="12" rx="3"/>
+      <path d="M12 3v4M8.5 12.5h.01M15.5 12.5h.01M9 16h6"/>
+      <circle cx="12" cy="3" r="1"/>
+    </svg>
+
+    <!-- TypeScript -->
+    <svg class="bg-logo logo-ts" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+      <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+      <path d="M7.5 11.5h4.5M9.75 11.5v6.5M17.5 12.2c-.5-.5-1.2-.7-1.9-.7-1.1 0-1.9.6-1.9 1.5 0 1 .9 1.4 2 1.7 1.2.3 2 .7 2 1.8 0 1-.9 1.6-2.1 1.6-1 0-1.8-.3-2.3-.9"/>
+    </svg>
+
+    <!-- React -->
+    <svg class="bg-logo logo-react" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+      <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.8"/>
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/>
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>
+    </svg>
+
+    <!-- Node.js / Hexagon -->
+    <svg class="bg-logo logo-node" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+      <path d="M12 2.5L20 7v10l-8 4.5L4 17V7l8-4.5z"/>
+      <path d="M9.5 15V9l5 6V9"/>
+    </svg>
+
+    <!-- Docker / Containers -->
+    <svg class="bg-logo logo-docker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+      <rect x="5" y="10" width="3" height="2.5"/>
+      <rect x="9" y="10" width="3" height="2.5"/>
+      <rect x="13" y="10" width="3" height="2.5"/>
+      <rect x="9" y="6.5" width="3" height="2.5"/>
+      <rect x="13" y="6.5" width="3" height="2.5"/>
+      <path d="M3 14h15.5c1.5 0 2.5-.8 3-2 .5 3-1.5 6.5-6.5 6.5H8c-3.5 0-5-2-5-4.5z"/>
+    </svg>
+
+    <!-- PostgreSQL / Database -->
+    <svg class="bg-logo logo-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+      <ellipse cx="12" cy="6" rx="7" ry="2.8"/>
+      <path d="M5 6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6"/>
+      <path d="M5 12v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6"/>
+    </svg>
+  </div>
 
   <header class="navbar">
     <a href="#top" class="logo" aria-label="Início - Bruno Santos">
@@ -50,7 +112,7 @@
       </div>
 
       <p class="hero-subtitle">
-        Conectando engenharia de software, automação corporativa e agentes de IA direto no problema real do cliente.
+        Engenharia de software, automação corporativa e agentes de IA aplicados direto no problema real do cliente.
       </p>
 
       <a href="#about" class="scroll-indicator" aria-label="Rolar para Sobre">
@@ -61,21 +123,35 @@
     <!-- ABOUT / TIMELINE -->
     <section id="about" class="section about-section">
       <div class="section-header">
-        <span class="section-eyebrow">SOBRE MIM</span>
-        <h2 class="section-title">CODE.AUTOMATE.SCALE.REPEAT</h2>
+        <span class="section-eyebrow">Sobre mim</span>
+        <h2 class="section-title">Code. Automate. Scale. Repeat.</h2>
       </div>
 
-      <div class="timeline">
+      <div class="timeline" id="timeline">
+        <div class="timeline-progress" id="timelineProgress" aria-hidden="true"></div>
+
         <article class="timeline-item">
           <div class="timeline-year">2025 – Presente</div>
           <div class="timeline-card">
-            <h3>Desenvolvimento de Automação, IA &amp; FDE</h3>
+            <h3>Desenvolvimento de Automação, IA e FDE</h3>
             <p class="timeline-lead">Atuação ponta a ponta com clientes corporativos: do levantamento de regras ao monitoramento em produção.</p>
-            <ul>
-              <li>🤖 Desenvolvimento e sustentação de bots em <strong>Python</strong> e <strong>Automation Anywhere</strong> integrados a ERPs e sistemas legados.</li>
-              <li>🧠 Foco atual em <strong>Agentes de IA</strong>, LLMs e <strong>Visão Computacional</strong> aplicados a processos reais.</li>
-              <li>🏅 Certificação <strong>BotCity Expert</strong> em orquestração e governança de robôs Python em nível enterprise.</li>
-              <li>🏆 <strong>1º lugar no Tech Challenge</strong> da Pós-Graduação em Full Stack Development (FIAP).</li>
+            <ul class="icon-list">
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="8" width="16" height="10" rx="2"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg>
+                <span>Desenvolvimento e sustentação de bots em <strong>Python</strong> e <strong>Automation Anywhere</strong> integrados a ERPs e sistemas legados.</span>
+              </li>
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/></svg>
+                <span>Foco atual em <strong>Agentes de IA</strong>, LLMs e <strong>Visão Computacional</strong> aplicados a processos reais.</span>
+              </li>
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2 4 2-1-7.5"/></svg>
+                <span>Certificação <strong>BotCity Expert</strong> em orquestração e governança de robôs Python em nível enterprise.</span>
+              </li>
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/></svg>
+                <span><strong>1º lugar no Tech Challenge</strong> da Pós-Graduação em Full Stack Development (FIAP).</span>
+              </li>
             </ul>
           </div>
         </article>
@@ -83,12 +159,21 @@
         <article class="timeline-item">
           <div class="timeline-year">2024</div>
           <div class="timeline-card">
-            <h3>Engenharia de RPA &amp; Visão Computacional</h3>
+            <h3>Engenharia de RPA e Visão Computacional</h3>
             <p class="timeline-lead">Automação em tempo integral com foco em escala, confiabilidade e redução de trabalho manual.</p>
-            <ul>
-              <li>📄 Criação de automação em Python (OpenCV, PyTesseract, PyAutoGUI) que processou <strong>+100 mil notas fiscais</strong> com <strong>+90% de autonomia</strong>.</li>
-              <li>🎓 Conclusão da graduação em <strong>Análise e Desenvolvimento de Sistemas</strong> (Impacta Tecnologia).</li>
-              <li>⚙️ Padronização de código, versionamento e apoio no onboarding de novos desenvolvedores.</li>
+            <ul class="icon-list">
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+                <span>Automação em Python (OpenCV, PyTesseract, PyAutoGUI) que processou <strong>+100 mil notas fiscais</strong> com <strong>+90% de autonomia</strong>.</span>
+              </li>
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 10l-10-5-10 5 10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+                <span>Conclusão da graduação em <strong>Análise e Desenvolvimento de Sistemas</strong> (Impacta Tecnologia).</span>
+              </li>
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+                <span>Padronização de código, versionamento e apoio no onboarding de novos desenvolvedores.</span>
+              </li>
             </ul>
           </div>
         </article>
@@ -96,11 +181,17 @@
         <article class="timeline-item">
           <div class="timeline-year">2022 – 2023</div>
           <div class="timeline-card">
-            <h3>Primeiros Robôs em Produção &amp; Dados</h3>
+            <h3>Primeiros Robôs em Produção e Dados</h3>
             <p class="timeline-lead">Da operação administrativa e fiscal para o desenvolvimento de software e automações.</p>
-            <ul>
-              <li>⚡ Primeiras automações em Python e Selenium para rotinas fiscais, financeiras e de estoque.</li>
-              <li>📊 Análise de indicadores e relatórios estratégicos em <strong>Power BI</strong>.</li>
+            <ul class="icon-list">
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+                <span>Primeiras automações em Python e Selenium para rotinas fiscais, financeiras e de estoque.</span>
+              </li>
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/></svg>
+                <span>Análise de indicadores e relatórios estratégicos em <strong>Power BI</strong>.</span>
+              </li>
             </ul>
           </div>
         </article>
@@ -110,8 +201,11 @@
           <div class="timeline-card">
             <h3>Onde Tudo Começou</h3>
             <p class="timeline-lead">Formação em Técnico em Informática pela ETEC.</p>
-            <ul>
-              <li>💻 Primeiras linhas de código, lógica de programação e base sólida em sistemas.</li>
+            <ul class="icon-list">
+              <li>
+                <svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
+                <span>Primeiras linhas de código, lógica de programação e base sólida em sistemas.</span>
+              </li>
             </ul>
           </div>
         </article>
@@ -177,8 +271,8 @@
     <section id="projects" class="section projects-section">
       <div class="projects-header">
         <div>
-          <span class="section-eyebrow">PROJETOS EM DESTAQUE</span>
-          <h2 class="section-title">EXPLORE MEU TRABALHO</h2>
+          <span class="section-eyebrow">Projetos em destaque</span>
+          <h2 class="section-title">Explore meu trabalho</h2>
         </div>
         <div class="carousel-controls">
           <button type="button" class="carousel-btn" id="prevBtn" aria-label="Projeto anterior">&#8592;</button>
@@ -189,7 +283,7 @@
       <div class="projects-viewport">
         <div class="projects-track" id="projectsTrack">
           <button type="button" class="project-card" data-project="0">
-            <span class="project-tag">RPA · COMPUTER VISION</span>
+            <span class="project-tag">RPA · Computer Vision</span>
             <h3 class="project-name">AllTrips RPA — Notas Fiscais</h3>
             <p class="project-desc">Automação em Python com OCR e visão computacional integrada a app de +60 motoristas para lançamento autônomo no ERP.</p>
             <div class="project-meta">
@@ -199,11 +293,11 @@
           </button>
 
           <button type="button" class="project-card" data-project="1">
-            <span class="project-tag">RPA · ENTERPRISE</span>
-            <h3 class="project-name">Compras Spot &amp; Cotação em ERP</h3>
+            <span class="project-tag">RPA · Enterprise</span>
+            <h3 class="project-name">Compras Spot e Cotação em ERP</h3>
             <p class="project-desc">Robô ponta a ponta para seleção de fornecedores, envio de cotações, comparação de propostas e registro automático no ERP.</p>
             <div class="project-meta">
-              <span>Projeto Interno</span>
+              <span>Projeto interno</span>
               <span>Automation Anywhere</span>
             </div>
           </button>
@@ -213,13 +307,13 @@
             <h3 class="project-name">Gestão de Fornecedores em ERP</h3>
             <p class="project-desc">Validação cadastral, contas bancárias, títulos pendentes, abertura automática de chamados via API e relatório gerencial.</p>
             <div class="project-meta">
-              <span>Projeto Interno</span>
+              <span>Projeto interno</span>
               <span>API REST</span>
             </div>
           </button>
 
           <button type="button" class="project-card" data-project="3">
-            <span class="project-tag">AI AGENTS · AUTOMATION</span>
+            <span class="project-tag">AI Agents · Automation</span>
             <h3 class="project-name">AI TaskBot Analyzer &amp; Editor</h3>
             <p class="project-desc">Skills e fluxos com agentes de IA para leitura, diagnóstico e edição assistida de robôs RPA direto pelo navegador.</p>
             <div class="project-meta">
@@ -229,7 +323,7 @@
           </button>
 
           <button type="button" class="project-card" data-project="4">
-            <span class="project-tag">FULL STACK · MVP</span>
+            <span class="project-tag">Full Stack · MVP</span>
             <h3 class="project-name">Resolve Aí — Gestão de Ocorrências</h3>
             <p class="project-desc">Plataforma Full Stack do Hackathon POSTECH com RBAC, rastreabilidade de ciclo de vida, dashboard e Docker.</p>
             <div class="project-meta">
@@ -239,7 +333,7 @@
           </button>
 
           <button type="button" class="project-card" data-project="5">
-            <span class="project-tag">FULL STACK · MOBILE</span>
+            <span class="project-tag">Full Stack · Mobile</span>
             <h3 class="project-name">Plataforma Educacional Web &amp; Mobile</h3>
             <p class="project-desc">API REST em TypeScript + MongoDB com JWT e aplicativo mobile em React Native (Expo) para gestão acadêmica.</p>
             <div class="project-meta">

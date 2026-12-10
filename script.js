@@ -40,6 +40,31 @@ document.querySelectorAll('.scramble').forEach((el, index) => {
   }, 32);
 });
 
+// Subtle scroll parallax for monochrome background logos + timeline progress beam
+const bgLogos = Array.from(document.querySelectorAll('.bg-logo'));
+const timeline = document.getElementById('timeline');
+const timelineProgress = document.getElementById('timelineProgress');
+
+function onScroll() {
+  const scrollY = window.scrollY;
+
+  bgLogos.forEach((logo, idx) => {
+    const speed = (idx % 2 === 0 ? 1 : -1) * (0.04 + (idx % 3) * 0.015);
+    const baseRot = idx % 2 === 0 ? -10 : 10;
+    logo.style.transform = `translateY(${scrollY * speed}px) rotate(${baseRot}deg)`;
+  });
+
+  if (timeline && timelineProgress) {
+    const rect = timeline.getBoundingClientRect();
+    const viewH = window.innerHeight;
+    const progress = Math.min(1, Math.max(0, (viewH * 0.65 - rect.top) / rect.height));
+    timelineProgress.style.height = `${(progress * 100).toFixed(1)}%`;
+  }
+}
+
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
 // Projects carousel
 const track = document.getElementById('projectsTrack');
 const prevBtn = document.getElementById('prevBtn');
@@ -88,7 +113,7 @@ updateCarousel();
 // Project details modal
 const projectsData = [
   {
-    tag: 'RPA · COMPUTER VISION',
+    tag: 'RPA · Computer Vision',
     title: 'AllTrips RPA — Lançamento Autônomo de Notas Fiscais',
     summary:
       'Solução ponta a ponta para automatizar o lançamento de notas fiscais de matéria-prima no ERP, conectando coleta em campo ao processamento inteligente.',
@@ -102,8 +127,8 @@ const projectsData = [
     note: 'Projeto corporativo interno (sem vínculo público).'
   },
   {
-    tag: 'RPA · ENTERPRISE',
-    title: 'Automação de Compras Spot & Cotação em ERP',
+    tag: 'RPA · Enterprise',
+    title: 'Automação de Compras Spot e Cotação em ERP',
     summary:
       'Robô corporativo para orquestrar o fluxo completo de compras spot dentro do módulo de compras do ERP.',
     highlights: [
@@ -117,7 +142,7 @@ const projectsData = [
   },
   {
     tag: 'RPA · API REST',
-    title: 'Manutenção Autônoma de Fornecedores & Títulos em ERP',
+    title: 'Manutenção Autônoma de Fornecedores e Títulos em ERP',
     summary:
       'Automação para saneamento cadastral de fornecedores, conferência financeira e abertura automática de chamados.',
     highlights: [
@@ -130,7 +155,7 @@ const projectsData = [
     note: 'Projeto corporativo interno (sem vínculo público).'
   },
   {
-    tag: 'AI AGENTS · AUTOMATION',
+    tag: 'AI Agents · Automation',
     title: 'AI TaskBot Analyzer & Editor',
     summary:
       'Conjunto de skills e fluxos com agentes de IA para inspecionar, documentar e editar robôs RPA diretamente via automação de navegador.',
@@ -143,7 +168,7 @@ const projectsData = [
     note: 'Projeto privado.'
   },
   {
-    tag: 'FULL STACK · MVP',
+    tag: 'Full Stack · MVP',
     title: 'Resolve Aí — Plataforma de Gestão de Ocorrências',
     summary:
       'MVP Full Stack desenvolvido no Hackathon POSTECH (FIAP) para registro, acompanhamento e resolução de ocorrências com rastreabilidade completa.',
@@ -157,7 +182,7 @@ const projectsData = [
     note: null
   },
   {
-    tag: 'FULL STACK · MOBILE',
+    tag: 'Full Stack · Mobile',
     title: 'Plataforma Educacional Full Stack & Mobile',
     summary:
       'API REST em TypeScript + MongoDB integrada a aplicativo mobile em React Native (Expo) para gestão de posts, professores e alunos.',
