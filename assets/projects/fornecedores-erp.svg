@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0e0e0e"/>
+  <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M0 240H640M0 280H640M0 320H640" stroke="#ffffff" stroke-opacity="0.03"/>
+  <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360" stroke="#ffffff" stroke-opacity="0.03"/>
+
+  <!-- Top bar -->
+  <rect x="28" y="24" width="584" height="36" rx="8" fill="#161616" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="48" cy="42" r="4" fill="#ff5a1f"/>
+  <text x="62" y="46" fill="#cfcfcf" font-family="monospace" font-size="12">FORNECEDORES_ERP // SANEAMENTO &amp; API</text>
+  <rect x="424" y="32" width="174" height="20" rx="5" fill="#ff5a1f" fill-opacity="0.16" stroke="#ff5a1f" stroke-opacity="0.5"/>
+  <text x="511" y="46" text-anchor="middle" fill="#ff8a5c" font-family="monospace" font-size="11" font-weight="bold">Automation Anywhere</text>
+
+  <!-- Left: SAP / ERP Checks -->
+  <rect x="28" y="80" width="276" height="252" rx="10" fill="#141414" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="48" y="108" fill="#9a9a9a" font-family="monospace" font-size="11">SAP / ERP // VALIDAÇÃO CADASTRAL</text>
+
+  <rect x="48" y="126" width="236" height="44" rx="6" fill="#1a1a1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="66" cy="148" r="5" fill="#27c93f"/>
+  <text x="80" y="152" fill="#f3f3f3" font-family="monospace" font-size="12">Empresa vinculada · OK</text>
+
+  <rect x="48" y="182" width="236" height="44" rx="6" fill="#1a1a1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="66" cy="204" r="5" fill="#27c93f"/>
+  <text x="80" y="208" fill="#f3f3f3" font-family="monospace" font-size="12">Dados bancários · OK</text>
+
+  <rect x="48" y="238" width="236" height="52" rx="6" fill="#ff5a1f" fill-opacity="0.1" stroke="#ff5a1f" stroke-opacity="0.45"/>
+  <circle cx="66" cy="264" r="5" fill="#ff5a1f"/>
+  <text x="80" y="260" fill="#ff8a5c" font-family="monospace" font-size="12" font-weight="bold">Pendência detectada</text>
+  <text x="80" y="277" fill="#cfcfcf" font-family="monospace" font-size="10">Disparando chamado via API</text>
+
+  <!-- Arrow -->
+  <path d="M312 206H348" stroke="#ff5a1f" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M342 199L351 206L342 213" stroke="#ff5a1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right: API REST + Report -->
+  <rect x="360" y="80" width="252" height="252" rx="10" fill="#141414" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="380" y="108" fill="#9a9a9a" font-family="monospace" font-size="11">API REST // CHAMADOS &amp; RELATÓRIO</text>
+
+  <rect x="380" y="126" width="212" height="86" rx="8" fill="#191919" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="394" y="148" fill="#ff8a5c" font-family="monospace" font-size="11">POST /api/v1/tickets</text>
+  <text x="394" y="168" fill="#cfcfcf" font-family="monospace" font-size="11">status: 201 Created</text>
+  <text x="394" y="188" fill="#9a9a9a" font-family="monospace" font-size="10">ticket_id: #88412 · auto</text>
+
+  <rect x="380" y="226" width="212" height="86" rx="8" fill="#191919" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="394" y="248" fill="#f3f3f3" font-family="sans-serif" font-size="13" font-weight="bold">Relatório Gerencial</text>
+  <rect x="394" y="264" width="140" height="8" rx="4" fill="#ff5a1f"/>
+  <rect x="394" y="280" width="180" height="8" rx="4" fill="#2b2b2b"/>
+  <rect x="394" y="294" width="110" height="8" rx="4" fill="#2b2b2b"/>
+</svg>

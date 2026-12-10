@@ -283,62 +283,80 @@
       <div class="projects-viewport">
         <div class="projects-track" id="projectsTrack">
           <button type="button" class="project-card" data-project="0">
+            <div class="project-thumb">
+              <img src="assets/projects/alltrips-rpa.svg" alt="Fluxo de referência AllTrips RPA — OCR e lançamento autônomo no ERP" loading="lazy" />
+            </div>
             <span class="project-tag">RPA · Computer Vision</span>
             <h3 class="project-name">AllTrips RPA — Notas Fiscais</h3>
             <p class="project-desc">Automação em Python com OCR e visão computacional integrada a app de +60 motoristas para lançamento autônomo no ERP.</p>
             <div class="project-meta">
-              <span>+100 mil notas</span>
-              <span>+90% autônomo</span>
+              <span class="highlight-pill is-accent">+100 mil notas</span>
+              <span class="highlight-pill is-accent">+90% autônomo</span>
             </div>
           </button>
 
           <button type="button" class="project-card" data-project="1">
+            <div class="project-thumb">
+              <img src="assets/projects/compras-spot.svg" alt="Fluxo de referência Compras Spot e Cotação em ERP" loading="lazy" />
+            </div>
             <span class="project-tag">RPA · Enterprise</span>
             <h3 class="project-name">Compras Spot e Cotação em ERP</h3>
             <p class="project-desc">Robô ponta a ponta para seleção de fornecedores, envio de cotações, comparação de propostas e registro automático no ERP.</p>
             <div class="project-meta">
-              <span>Projeto interno</span>
-              <span>Automation Anywhere</span>
+              <span class="highlight-pill is-accent">Automation Anywhere</span>
+              <span class="highlight-pill">ERP · Ponta a ponta</span>
             </div>
           </button>
 
           <button type="button" class="project-card" data-project="2">
+            <div class="project-thumb">
+              <img src="assets/projects/fornecedores-erp.svg" alt="Fluxo de referência Gestão de Fornecedores em ERP via API REST" loading="lazy" />
+            </div>
             <span class="project-tag">RPA · API REST</span>
             <h3 class="project-name">Gestão de Fornecedores em ERP</h3>
             <p class="project-desc">Validação cadastral, contas bancárias, títulos pendentes, abertura automática de chamados via API e relatório gerencial.</p>
             <div class="project-meta">
-              <span>Projeto interno</span>
-              <span>API REST</span>
+              <span class="highlight-pill is-accent">Automation Anywhere</span>
+              <span class="highlight-pill">API REST · SAP/ERP</span>
             </div>
           </button>
 
           <button type="button" class="project-card" data-project="3">
+            <div class="project-thumb">
+              <img src="assets/projects/ai-taskbot.svg" alt="Fluxo de referência AI TaskBot Analyzer & Editor" loading="lazy" />
+            </div>
             <span class="project-tag">AI Agents · Automation</span>
             <h3 class="project-name">AI TaskBot Analyzer &amp; Editor</h3>
             <p class="project-desc">Skills e fluxos com agentes de IA para leitura, diagnóstico e edição assistida de robôs RPA direto pelo navegador.</p>
             <div class="project-meta">
-              <span>Agentes de IA</span>
-              <span>Browser Automation</span>
+              <span class="highlight-pill is-accent">Agentes de IA</span>
+              <span class="highlight-pill is-accent">Automation Anywhere</span>
             </div>
           </button>
 
           <button type="button" class="project-card" data-project="4">
+            <div class="project-thumb">
+              <img src="assets/projects/resolve-ai.svg" alt="Preview de referência Resolve Aí — Gestão de Ocorrências" loading="lazy" />
+            </div>
             <span class="project-tag">Full Stack · MVP</span>
             <h3 class="project-name">Resolve Aí — Gestão de Ocorrências</h3>
             <p class="project-desc">Plataforma Full Stack do Hackathon POSTECH com RBAC, rastreabilidade de ciclo de vida, dashboard e Docker.</p>
             <div class="project-meta">
-              <span>React · Node · Prisma</span>
-              <span>GitHub ↗</span>
+              <span class="highlight-pill is-accent">React · Node · Prisma</span>
+              <span class="highlight-pill">GitHub ↗</span>
             </div>
           </button>
 
           <button type="button" class="project-card" data-project="5">
+            <div class="project-thumb">
+              <img src="assets/projects/plataforma-edu.svg" alt="Preview de referência Plataforma Educacional Web & Mobile" loading="lazy" />
+            </div>
             <span class="project-tag">Full Stack · Mobile</span>
             <h3 class="project-name">Plataforma Educacional Web &amp; Mobile</h3>
             <p class="project-desc">API REST em TypeScript + MongoDB com JWT e aplicativo mobile em React Native (Expo) para gestão acadêmica.</p>
             <div class="project-meta">
-              <span>TypeScript · React Native</span>
-              <span>GitHub ↗</span>
+              <span class="highlight-pill is-accent">TypeScript · React Native</span>
+              <span class="highlight-pill">GitHub ↗</span>
             </div>
           </button>
         </div>
@@ -369,6 +387,9 @@
   <div class="modal-backdrop" id="projectModal" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button type="button" class="modal-close" id="modalClose" aria-label="Fechar detalhes">&times;</button>
+      <div class="modal-preview">
+        <img id="modalImage" src="" alt="" />
+      </div>
       <span class="project-tag" id="modalTag"></span>
       <h3 id="modalTitle"></h3>
       <p id="modalSummary"></p>

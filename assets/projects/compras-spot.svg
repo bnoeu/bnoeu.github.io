@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0e0e0e"/>
+  <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M0 240H640M0 280H640M0 320H640" stroke="#ffffff" stroke-opacity="0.03"/>
+  <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360" stroke="#ffffff" stroke-opacity="0.03"/>
+
+  <!-- Top bar -->
+  <rect x="28" y="24" width="584" height="36" rx="8" fill="#161616" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="48" cy="42" r="4" fill="#27c93f"/>
+  <text x="62" y="46" fill="#cfcfcf" font-family="monospace" font-size="12">COMPRAS_SPOT // ERP WORKFLOW</text>
+  <rect x="424" y="32" width="174" height="20" rx="5" fill="#ff5a1f" fill-opacity="0.16" stroke="#ff5a1f" stroke-opacity="0.5"/>
+  <text x="511" y="46" text-anchor="middle" fill="#ff8a5c" font-family="monospace" font-size="11" font-weight="bold">Automation Anywhere</text>
+
+  <!-- 3-step pipeline -->
+  <rect x="28" y="80" width="176" height="68" rx="8" fill="#151515" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="44" y="104" fill="#ff8a5c" font-family="monospace" font-size="10">01 · FILTRO</text>
+  <text x="44" y="126" fill="#f3f3f3" font-family="sans-serif" font-size="14" font-weight="bold">Solicitações</text>
+
+  <path d="M210 114H226" stroke="#ff5a1f" stroke-width="2"/>
+
+  <rect x="232" y="80" width="176" height="68" rx="8" fill="#151515" stroke="#ff5a1f" stroke-opacity="0.45"/>
+  <text x="248" y="104" fill="#ff8a5c" font-family="monospace" font-size="10">02 · COTAÇÃO</text>
+  <text x="248" y="126" fill="#f3f3f3" font-family="sans-serif" font-size="14" font-weight="bold">Comparar Propostas</text>
+
+  <path d="M414 114H430" stroke="#ff5a1f" stroke-width="2"/>
+
+  <rect x="436" y="80" width="176" height="68" rx="8" fill="#151515" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="452" y="104" fill="#ff8a5c" font-family="monospace" font-size="10">03 · ERP</text>
+  <text x="452" y="126" fill="#f3f3f3" font-family="sans-serif" font-size="14" font-weight="bold">Orçamento Final</text>
+
+  <!-- Quote Matrix -->
+  <rect x="28" y="168" width="584" height="164" rx="10" fill="#141414" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="48" y="196" fill="#9a9a9a" font-family="monospace" font-size="11">MATRIZ AUTOMATIZADA DE PROPOSTAS</text>
+
+  <!-- Row 1 Winner -->
+  <rect x="48" y="212" width="544" height="34" rx="6" fill="#ff5a1f" fill-opacity="0.12" stroke="#ff5a1f" stroke-opacity="0.5"/>
+  <text x="64" y="234" fill="#f3f3f3" font-family="monospace" font-size="12" font-weight="bold">Fornecedor A</text>
+  <text x="250" y="234" fill="#cfcfcf" font-family="monospace" font-size="12">Prazo: 2 dias</text>
+  <text x="410" y="234" fill="#ff8a5c" font-family="monospace" font-size="12" font-weight="bold">R$ 14.200</text>
+  <text x="520" y="234" fill="#ff8a5c" font-family="monospace" font-size="11" font-weight="bold">[VENCEDOR]</text>
+
+  <!-- Row 2 -->
+  <rect x="48" y="254" width="544" height="30" rx="6" fill="#191919" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="64" y="274" fill="#9a9a9a" font-family="monospace" font-size="12">Fornecedor B</text>
+  <text x="250" y="274" fill="#9a9a9a" font-family="monospace" font-size="12">Prazo: 4 dias</text>
+  <text x="410" y="274" fill="#9a9a9a" font-family="monospace" font-size="12">R$ 15.890</text>
+
+  <!-- Row 3 -->
+  <rect x="48" y="290" width="544" height="30" rx="6" fill="#191919" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="64" y="310" fill="#9a9a9a" font-family="monospace" font-size="12">Fornecedor C</text>
+  <text x="250" y="310" fill="#9a9a9a" font-family="monospace" font-size="12">Prazo: 5 dias</text>
+  <text x="410" y="310" fill="#9a9a9a" font-family="monospace" font-size="12">R$ 16.450</text>
+</svg>
