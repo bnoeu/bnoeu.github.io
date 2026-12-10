@@ -82,7 +82,7 @@ body {
   100% { transform: translate(4%, 0); }
 }
 
-/* Logos monocromáticos das tecnologias no fundo */
+/* Logos monocromáticos das tecnologias integrados ao grid do fundo */
 .bg-logos {
   position: fixed;
   inset: 0;
@@ -94,18 +94,19 @@ body {
 
 .bg-logo {
   position: absolute;
-  color: rgba(255, 255, 255, 0.045);
+  height: auto;
+  color: rgba(255, 255, 255, 0.032);
   transition: transform 0.3s linear;
 }
 
-.logo-python { width: 88px; top: 14%; left: 7%; transform: rotate(-10deg); }
-.logo-opencv { width: 84px; top: 18%; right: 9%; transform: rotate(12deg); }
-.logo-rpa    { width: 76px; top: 44%; left: 4%; transform: rotate(8deg); }
-.logo-ts     { width: 70px; top: 48%; right: 6%; transform: rotate(-8deg); }
-.logo-react  { width: 92px; top: 72%; left: 10%; transform: rotate(14deg); }
-.logo-node   { width: 76px; top: 76%; right: 11%; transform: rotate(-12deg); }
-.logo-docker { width: 82px; top: 30%; left: 82%; transform: rotate(6deg); }
-.logo-db     { width: 68px; top: 62%; left: 16%; transform: rotate(-6deg); }
+.logo-python { width: 36px; top: 14%; left: 7%; transform: rotate(-10deg); }
+.logo-opencv { width: 36px; top: 18%; right: 9%; transform: rotate(12deg); }
+.logo-rpa    { width: 34px; top: 44%; left: 4%; transform: rotate(8deg); }
+.logo-ts     { width: 32px; top: 48%; right: 6%; transform: rotate(-8deg); }
+.logo-react  { width: 38px; top: 72%; left: 10%; transform: rotate(14deg); }
+.logo-node   { width: 34px; top: 76%; right: 11%; transform: rotate(-12deg); }
+.logo-docker { width: 36px; top: 30%; left: 82%; transform: rotate(6deg); }
+.logo-db     { width: 32px; top: 62%; left: 16%; transform: rotate(-6deg); }
 
 /* NAVBAR */
 .navbar {
@@ -814,7 +815,6 @@ body {
 
   .bg-logo {
     opacity: 0.65;
-    transform: scale(0.75);
   }
 }
 
